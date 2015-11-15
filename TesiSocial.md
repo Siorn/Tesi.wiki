@@ -13,4 +13,4 @@ Used technologies:
 * MariaDB
 
 ER Model:
-![[ER Model]](http://i.imgur.com/fJjzeRd.png)
+![ER Model](http://i.imgur.com/fJjzeRd.png)
