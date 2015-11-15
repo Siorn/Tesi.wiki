@@ -12,5 +12,5 @@ Used technologies:
 * Apache Web Server
 * MariaDB
 
-ER Model:
+ER Model:<br>
 ![ER Model](http://i.imgur.com/fJjzeRd.png)
