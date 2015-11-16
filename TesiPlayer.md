@@ -17,4 +17,4 @@ Used technologies:
 * Android Development kit
 
 ER Model: <br>
-![ER Model](http://q43i.imgup.net/ERee9e.png)
+![ER Model](http://q43.imgup.net/ERee9e.png)
