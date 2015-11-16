@@ -15,3 +15,6 @@ Used technologies:
 * SQLite Database
 * Native Android 4.0 ICS library
 * Android Development kit
+
+ER Model: <br>
+![ER Model](http://q43i.imgup.net/ERee9e.png)
